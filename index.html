@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UD Surya Motor | Solusi Otomotif Tepercaya & Suku Cadang Berkualitas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Barlow+Condensed:wght@700;900&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #f8fafc; }
+        .font-sporty { font-family: 'Barlow Condensed', sans-serif; }
+        
+        .hero-automotive {
+            background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.95)), 
+                        url('https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .orange-accent {
+            background-color: #f97316;
+        }
+
+        .text-orange {
+            color: #f97316;
+        }
+
+        .border-orange {
+            border-color: #f97316;
+        }
+
+        .motor-card {
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .motor-card:hover {
+            transform: translateY(-6px);
+            border-color: #f97316;
+            box-shadow: 0 20px 25px -5px rgba(249, 115, 22, 0.08);
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased">
+
+    <nav class="fixed w-full z-50 bg-slate-950/95 border-b border-slate-900 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center shadow-lg shadow-orange-500/20">
+                    <i class="fas fa-motorcycle text-white text-xl"></i>
+                </div>
+                <div class="leading-none">
+                    <span class="text-2xl font-sporty font-black tracking-wider text-white block uppercase">SURYA MOTOR</span>
+                    <span class="text-[9px] uppercase tracking-[0.3em] font-bold text-orange">Usaha Dagang</span>
+                </div>
+            </div>
+            <div class="hidden md:flex space-x-10 text-[11px] font-bold uppercase tracking-widest text-slate-400">
+                <a href="#home" class="hover:text-white transition">Beranda</a>
+                <a href="#services" class="hover:text-white transition">Layanan</a>
+                <a href="#showroom" class="hover:text-white transition">Produk</a>
+                <a href="#contact" class="hover:text-white transition">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-automotive h-screen flex items-center px-6 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto w-full relative z-10">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-500/10 border border-orange-500/20 text-orange text-[10px] font-bold mb-8 uppercase tracking-widest">
+                    <i class="fas fa-check-circle"></i> Entitas Bisnis Terverifikasi • Layanan Transparan
+                </div>
+                <h1 class="text-6xl md:text-8xl font-sporty font-black text-white mb-8 leading-none uppercase tracking-tight">
+                    Performa Prima, <br>Kendaraan <span class="text-orange">Tepercaya.</span>
+                </h1>
+                <p class="text-lg text-slate-300 mb-12 leading-relaxed max-w-xl font-light">
+                    UD Surya Motor menghadirkan pilihan armada motor bekas berkualitas tinggi, suku cadang original, serta penanganan servis mekanik ahli untuk memastikan keamanan penuh perjalanan Anda.
+                </p>
+                <div class="flex flex-col md:flex-row gap-6">
+                    <a href="#services" class="bg-orange-500 text-white px-10 py-4 font-bold uppercase text-[11px] tracking-widest hover:bg-orange-600 transition-all text-center rounded shadow-xl shadow-orange-500/20">
+                        Layanan Otomotif
+                    </a>
+                    <a href="#contact" class="border border-slate-500 text-white px-10 py-4 font-bold uppercase text-[11px] tracking-widest hover:bg-white hover:text-slate-900 transition-all text-center rounded">
+                        Hubungi Showroom
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="services" class="py-32 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-24 gap-8">
+                <div class="max-w-xl">
+                    <h2 class="text-3xl md:text-5xl font-sporty font-black text-slate-900 mb-6 uppercase tracking-tight">Solusi Berkendara Terpadu</h2>
+                    <p class="text-slate-500 leading-relaxed font-light border-l-2 border-orange pl-8 italic">"Kami mengedepankan kualitas pengerjaan mekanis dan keaslian komponen demi keselamatan berkendara jangka panjang jangka panjang."</p>
+                </div>
+                <div class="text-slate-200 font-sporty text-6xl font-black tracking-widest hidden lg:block">SURYA MOTOR</div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-10 bg-slate-50 border border-slate-100 rounded-3xl motor-card group">
+                    <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center mb-8 shadow-sm group-hover:bg-slate-900 transition-colors">
+                        <i class="fas fa-handshake text-2xl text-slate-700 group-hover:text-orange"></i>
+                    </div>
+                    <h4 class="text-xl font-sporty font-bold mb-4 text-slate-900 uppercase tracking-wider">Jual Beli Motor Berkualitas</h4>
+                    <p class="text-slate-500 text-sm leading-relaxed font-light">Penyediaan unit kendaraan roda dua bekas pilihan yang telah lolos inspeksi teknis ketat dan memiliki kelengkapan legalitas hukum surat.</p>
+                </div>
+                <div class="p-10 bg-slate-50 border border-slate-100 rounded-3xl motor-card group">
+                    <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center mb-8 shadow-sm group-hover:bg-slate-900 transition-colors">
+                        <i class="fas fa-screwdrivers-wrench text-2xl text-slate-700 group-hover:text-orange"></i>
+                    </div>
+                    <h4 class="text-xl font-sporty font-bold mb-4 text-slate-900 uppercase tracking-wider">Servis & Perawatan Rutin</h4>
+                    <p class="text-slate-500 text-sm leading-relaxed font-light">Tune-up mesin, penggantian oli berkala, perbaikan sistem transmisi, hingga kelistrikan yang ditangani langsung oleh montir berpengalaman.</p>
+                </div>
+                <div class="p-10 bg-slate-50 border border-slate-100 rounded-3xl motor-card group">
+                    <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center mb-8 shadow-sm group-hover:bg-slate-900 transition-colors">
+                        <i class="fas fa-gears text-2xl text-slate-700 group-hover:text-orange"></i>
+                    </div>
+                    <h4 class="text-xl font-sporty font-bold mb-4 text-slate-900 uppercase tracking-wider">Suku Cadang Asli</h4>
+                    <p class="text-slate-500 text-sm leading-relaxed font-light">Ketersediaan komponen suku cadang (*spareparts*) original dari berbagai brand produsen motor ternama demi keawetan optimal mesin.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="showroom" class="py-32 px-6 bg-slate-950 text-white overflow-hidden relative">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-24 relative z-10">
+            <div class="md:w-1/2">
+                <h3 class="text-4xl font-sporty font-black text-white mb-8 uppercase tracking-widest">Workshop & <br><span class="text-orange italic font-normal">Pusat Layanan Strategis</span></h3>
+                <p class="text-slate-400 mb-10 text-lg font-light leading-relaxed">UD Surya Motor berkomitmen penuh untuk menghapus kekhawatiran Anda saat membeli kendaraan bekas atau melakukan perawatan. Setiap pengerjaan dan transaksi didasari oleh transparansi harga serta jaminan kualitas fisik.</p>
+                
+                <div class="space-y-6 text-xs tracking-wider uppercase font-semibold font-mono">
+                    <div class="flex items-center gap-4">
+                        <i class="fas fa-check-circle text-orange text-lg"></i>
+                        <span class="text-slate-300">Garansi Unit dan Pengerjaan Servis Terjamin</span>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <i class="fas fa-shield-halved text-orange text-lg"></i>
+                        <span class="text-slate-300">Pemeriksaan Komparatif Komponen sebelum Unit Keluar</span>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-1/2 w-full">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=2070&auto=format&fit=crop" alt="Premium Modern Motorcycle Unit" class="rounded-3xl shadow-2xl grayscale hover:grayscale-0 transition duration-1000">
+                    <div class="absolute -bottom-8 -right-8 bg-orange-500 p-8 hidden md:block rounded-2xl shadow-xl">
+                        <i class="fas fa-wrench text-4xl text-slate-950"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-white py-32 px-6 border-t border-slate-100">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl md:text-6xl font-sporty font-black text-slate-900 mb-12 uppercase tracking-tight">Hubungi Pusat Servis Kami</h2>
+            <p class="text-slate-500 mb-16 text-lg font-light">Ingin melakukan konsultasi estimasi biaya perbaikan, pengecekan ketersediaan suku cadang tertentu, atau melakukan pemesanan unit motor pilihan? Tim admin kami siap melayani Anda.</p>
+            
+            <div class="grid md:grid-cols-2 gap-8 text-left mb-20">
+                <div class="p-10 bg-slate-50 border border-slate-200 rounded-2xl flex flex-col justify-center">
+                    <p class="text-orange text-[10px] uppercase tracking-widest mb-4 font-bold">Official Registered Trading Entity</p>
+                    <p class="text-slate-800 font-sporty text-2xl font-bold tracking-wider uppercase leading-relaxed">UD SURYA MOTOR</p>
+                    <p class="text-xs text-slate-400 mt-1">Indonesia</p>
+                </div>
+                <div class="p-10 border border-slate-200 rounded-2xl bg-slate-50 flex flex-col justify-center">
+                    <p class="text-orange text-[10px] uppercase tracking-widest mb-4 font-bold">Customer Service & Booking</p>
+                    <p class="text-slate-900 font-bold text-md tracking-widest uppercase">contact@suryamotor.co.id</p>
+                    <p class="text-xs text-slate-400 mt-2">Jam Operasional: Senin - Sabtu (08:00 - 17:00 WIB)</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col items-center pt-20 border-t border-slate-100 gap-10">
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 bg-slate-950 flex items-center justify-center rounded">
+                        <i class="fas fa-motorcycle text-orange text-xs"></i>
+                    </div>
+                    <span class="text-xs font-bold tracking-[0.5em] uppercase text-slate-900 leading-none">UD Surya Motor</span>
+                </div>
+                <p class="text-[9px] text-slate-400 uppercase tracking-[0.5em] font-bold">
+                    &copy; 2026 UD Surya Motor. All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
